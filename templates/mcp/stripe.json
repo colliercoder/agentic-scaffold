@@ -1,0 +1,11 @@
+{
+  "_comment": "Stripe MCP server for billing management. Requires STRIPE_SECRET_KEY env var.",
+  "stripe": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "@stripe/mcp"],
+    "env": {
+      "STRIPE_SECRET_KEY": "YOUR_STRIPE_SECRET_KEY"
+    }
+  }
+}

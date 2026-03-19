@@ -1,0 +1,11 @@
+{
+  "_comment": "Render MCP server for deployment management. Requires RENDER_API_KEY env var.",
+  "render": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "@render/mcp-server"],
+    "env": {
+      "RENDER_API_KEY": "YOUR_RENDER_API_KEY"
+    }
+  }
+}

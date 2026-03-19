@@ -1,0 +1,42 @@
+{
+  "_comment": "Template hook configurations. Merge relevant hooks into your .claude/settings.local.json",
+
+  "python_auto_format": {
+    "_description": "Auto-run ruff fix after writing/editing Python files",
+    "event": "PostToolUse",
+    "matcher": "Write|Edit",
+    "hooks": [{
+      "type": "command",
+      "command": "cd {{BACKEND_DIR}} && uv run ruff check --fix . && uv run ruff format ."
+    }]
+  },
+
+  "js_auto_format": {
+    "_description": "Auto-run prettier after writing/editing JS/TS files",
+    "event": "PostToolUse",
+    "matcher": "Write|Edit",
+    "hooks": [{
+      "type": "command",
+      "command": "cd {{FRONTEND_DIR}} && npx prettier --write --ignore-unknown ."
+    }]
+  },
+
+  "stop_notification_macos": {
+    "_description": "Play a sound when Claude Code session ends (macOS)",
+    "event": "Stop",
+    "hooks": [{
+      "type": "command",
+      "command": "osascript -e 'display notification \"Session complete\" with title \"Claude Code\" sound name \"Glass\"'"
+    }]
+  },
+
+  "session_start_reminder": {
+    "_description": "Show a reminder at session start",
+    "event": "SessionStart",
+    "matcher": "startup|resume|clear|compact",
+    "hooks": [{
+      "type": "command",
+      "command": "echo 'Run /sync-project to get up to speed.'"
+    }]
+  }
+}

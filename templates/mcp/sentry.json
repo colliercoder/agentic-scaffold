@@ -1,0 +1,8 @@
+{
+  "_comment": "Sentry MCP server. Requires sentry plugin to be enabled globally: claude plugins add sentry",
+  "sentry": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "@sentry/mcp-server"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_comment": "Replace YOUR_PROJECT_REF with your Supabase project reference (found in project settings URL)",
+  "supabase": {
+    "type": "http",
+    "url": "https://mcp.supabase.com/mcp?project_ref=YOUR_PROJECT_REF"
+  }
+}
