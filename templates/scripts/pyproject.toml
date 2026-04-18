@@ -1,0 +1,11 @@
+[project]
+name = "agentic-memory-scripts"
+version = "0.1.0"
+description = "Auto-capture session learnings into curated learnings/ and memory/. Inspired by Cole Medin's claude-memory-compiler and Karpathy's LLM wiki idea."
+requires-python = ">=3.10"
+dependencies = [
+    "claude-agent-sdk>=0.1.0",
+]
+
+[tool.uv]
+package = false
